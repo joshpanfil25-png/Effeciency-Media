@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://efficiencymedia.com/sitemap.xml
